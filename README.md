@@ -26,16 +26,69 @@
 
 ## 🛠️ Compétences et technologies
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,spring,react,ts,js,html,css,tailwind,nodejs,express,python,c,arduino,matlab&theme=dark" alt="Langages et frameworks" />
-</p>
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,mongodb,redis,docker,githubactions,git,github,gitlab,linux,bash,nginx,vercel,maven,idea,vscode,postman&theme=dark" alt="Bases de données, DevOps et outils" />
-</p>
+### Langages
+<table><tr>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=java" width="48" alt="Java"><br><sub><b>Java</b></sub></td>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=python" width="48" alt="Python"><br><sub><b>Python</b></sub></td>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=c" width="48" alt="C"><br><sub><b>C</b></sub></td>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=js" width="48" alt="JavaScript"><br><sub><b>JavaScript</b></sub></td>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=ts" width="48" alt="TypeScript"><br><sub><b>TypeScript</b></sub></td>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=matlab" width="48" alt="MATLAB"><br><sub><b>MATLAB</b></sub></td>
+</tr></table>
 
+### Backend
+<table><tr>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=spring" width="48" alt="Spring Boot"><br><sub><b>Spring Boot</b></sub></td>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=nodejs" width="48" alt="Node.js"><br><sub><b>Node.js</b></sub></td>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=express" width="48" alt="Express"><br><sub><b>Express</b></sub></td>
+</tr></table>
+
+### Frontend
+<table><tr>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=html" width="48" alt="HTML5"><br><sub><b>HTML5</b></sub></td>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=css" width="48" alt="CSS3"><br><sub><b>CSS3</b></sub></td>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=react" width="48" alt="React"><br><sub><b>React</b></sub></td>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=tailwind" width="48" alt="Tailwind CSS"><br><sub><b>Tailwind CSS</b></sub></td>
+</tr></table>
+
+### Bases de données
+<table><tr>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=mysql" width="48" alt="MySQL"><br><sub><b>MySQL</b></sub></td>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=postgres" width="48" alt="PostgreSQL"><br><sub><b>PostgreSQL</b></sub></td>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=sqlite" width="48" alt="SQLite"><br><sub><b>SQLite</b></sub></td>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=mongodb" width="48" alt="MongoDB"><br><sub><b>MongoDB</b></sub></td>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=redis" width="48" alt="Redis"><br><sub><b>Redis</b></sub></td>
+</tr></table>
+
+### DevOps et déploiement
+<table><tr>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=docker" width="48" alt="Docker"><br><sub><b>Docker</b></sub></td>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=githubactions" width="48" alt="GitHub Actions"><br><sub><b>GitHub Actions</b></sub></td>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=linux" width="48" alt="Linux"><br><sub><b>Linux</b></sub></td>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=bash" width="48" alt="Bash"><br><sub><b>Bash</b></sub></td>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=nginx" width="48" alt="Nginx"><br><sub><b>Nginx</b></sub></td>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=vercel" width="48" alt="Vercel"><br><sub><b>Vercel</b></sub></td>
+</tr></table>
+
+### Outils et versioning
+<table><tr>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=git" width="48" alt="Git"><br><sub><b>Git</b></sub></td>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=github" width="48" alt="GitHub"><br><sub><b>GitHub</b></sub></td>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=gitlab" width="48" alt="GitLab"><br><sub><b>GitLab</b></sub></td>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=maven" width="48" alt="Maven"><br><sub><b>Maven</b></sub></td>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=idea" width="48" alt="IntelliJ IDEA"><br><sub><b>IntelliJ IDEA</b></sub></td>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=vscode" width="48" alt="VS Code"><br><sub><b>VS Code</b></sub></td>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=postman" width="48" alt="Postman"><br><sub><b>Postman</b></sub></td>
+</tr></table>
+
+### Embarqué
+<table><tr>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=arduino" width="48" alt="Arduino"><br><sub><b>Arduino</b></sub></td>
+</tr></table>
+
+**Autres technologies** : Vaadin, JavaFX, Keycloak, VHDL, Modbus TCP, TCP/IP  
 **Sécurité** : Keycloak / OAuth2, JWT, bcrypt, sessions sécurisées, rate limiting, OWASP Top 10  
-**Architecture** : MVC, MVP, SOLID, design patterns, Clean Architecture, UML  
-**Embarqué et réseaux** : C (Arduino), VHDL, Modbus TCP, TCP/IP
+**Architecture** : MVC, MVP, SOLID, design patterns, Clean Architecture, UML
 
 ---
 
