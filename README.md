@@ -92,14 +92,68 @@
 
 ---
 
-## 🚀 Projets à la une
+## 🚀 Projets
 
-- **Portfolio full stack** (Spring Boot, React, PostgreSQL) : [site en ligne](https://portfolio-frontend-azure-three.vercel.app/) · [frontend](https://github.com/amarwade/portfolio-frontend) · [backend](https://github.com/amarwade/-portfolio-backend)
-- **Blog sécurisé** (Java, Spring Boot, Vaadin, MySQL, Keycloak) : MVC côté backend, MVP côté interface · [code](https://github.com/amarwade/projet-blog-fin-d-etude)
-- **Gestion des emprunts d'ordinateurs** (Node.js, Express, SQLite, Docker, GitHub Actions), projet d'équipe : [code](https://github.com/amarwade/Gestion_emprunt)
-- **Supervision d'une unité de production** (Python, Modbus TCP) : [code](https://github.com/amarwade/supervision-d-une-unite-de-production)
-- **Gestion de dépenses** (Java, MVC, SOLID) : [code](https://github.com/amarwade/Application-de-gestion-des-depenses-en-console)
-- **Projet Kassu Resto** (C, algorithmique) : [code](https://github.com/amarwade/Projet-Kassu-Resto-)
+Chaque projet a un README avec des captures, les instructions pour le lancer et ses choix techniques.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/amarwade/portfolio-frontend"><img src="captures/portfolio.webp" alt="Portfolio full stack" width="100%"></a>
+<br><b><a href="https://github.com/amarwade/portfolio-frontend">Portfolio full stack</a></b><br>
+<sub>React, API Spring Boot, PostgreSQL ; déployé sur Vercel, Render et Neon.</sub><br>
+<sub><i>React · Spring Boot · PostgreSQL</i> · <a href="https://portfolio-frontend-azure-three.vercel.app/">site</a> · <a href="https://github.com/amarwade/portfolio-frontend">frontend</a> · <a href="https://github.com/amarwade/-portfolio-backend">API</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/amarwade/projet-blog-fin-d-etude"><img src="captures/blog.webp" alt="Blog communautaire sécurisé" width="100%"></a>
+<br><b><a href="https://github.com/amarwade/projet-blog-fin-d-etude">Blog communautaire sécurisé</a></b><br>
+<sub>Projet de fin d'études : authentification Keycloak (OAuth2) et rôles avec Spring Security.</sub><br>
+<sub><i>Java · Spring Boot · Vaadin · Keycloak</i></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/amarwade/Gestion_emprunt"><img src="captures/eduloan.webp" alt="Gestion des emprunts d'ordinateurs" width="100%"></a>
+<br><b><a href="https://github.com/amarwade/Gestion_emprunt">Gestion des emprunts d'ordinateurs</a></b><br>
+<sub>Projet d'équipe en Scrum : backend, base SQLite et sécurité, image Docker testée par la CI.</sub><br>
+<sub><i>Node.js · Express · SQLite · Docker</i></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/amarwade/supervision-d-une-unite-de-production"><img src="captures/supervision.webp" alt="Supervision d'une unité de production" width="100%"></a>
+<br><b><a href="https://github.com/amarwade/supervision-d-une-unite-de-production">Supervision d'une unité de production</a></b><br>
+<sub>Interface opérateur temps réel en Modbus TCP, alarmes horodatées, 59 tests pytest.</sub><br>
+<sub><i>Python · Modbus TCP · pytest</i></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/amarwade/Daral-Bi-vente-de-betails"><img src="captures/daral-bi.webp" alt="Daral bi, vente de bétail" width="100%"></a>
+<br><b><a href="https://github.com/amarwade/Daral-Bi-vente-de-betails">Daral bi, vente de bétail</a></b><br>
+<sub>Projet d'équipe repris et réécrit : annonces, réservation, espace vendeur, 48 tests de bout en bout.</sub><br>
+<sub><i>PHP · MySQL · JavaScript</i></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/amarwade/Projet_Sudoku_ING1"><img src="captures/sudoku.webp" alt="Sudoku en console" width="100%"></a>
+<br><b><a href="https://github.com/amarwade/Projet_Sudoku_ING1">Sudoku en console</a></b><br>
+<sub>Projet d'équipe : trois niveaux, sauvegarde de partie, erreurs signalées en couleur.</sub><br>
+<sub><i>C · console Windows</i></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/amarwade/Application-de-gestion-des-depenses-en-console"><img src="captures/depenses.webp" alt="Gestion de dépenses" width="100%"></a>
+<br><b><a href="https://github.com/amarwade/Application-de-gestion-des-depenses-en-console">Gestion de dépenses</a></b><br>
+<sub>Revenus, dépenses par catégorie et solde, sauvegardés dans un fichier ; architecture MVC.</sub><br>
+<sub><i>Java · MVC</i></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/amarwade/Projet-Kassu-Resto-"><img src="captures/kassu-resto.webp" alt="Kassu Resto" width="100%"></a>
+<br><b><a href="https://github.com/amarwade/Projet-Kassu-Resto-">Kassu Resto</a></b><br>
+<sub>Prise de commande d'un restaurant : carte, choix des plats, bilan et temps d'attente.</sub><br>
+<sub><i>C · algorithmique</i></sub>
+</td>
+</tr>
+</table>
 
 ---
 
@@ -116,6 +170,6 @@
 
 <p>
   <a href="https://portfolio-frontend-azure-three.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-1f9d8a?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="[à compléter]"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/amar-wade-dev"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:amarwade927@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
 </p>
