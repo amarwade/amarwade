@@ -17,6 +17,7 @@
 ## 👨‍💻 À propos de moi
 
 - 🎓 Élève-ingénieur en informatique en 2e année à l'**EILCO** (Calais), DUT Informatique (mention Bien)
+- 🌍 Français et wolof (langues maternelles), anglais (TOEIC 735)
 - 🔭 Je conçois des applications web **sécurisées** en Java et Spring Boot, du backend au déploiement cloud (Docker, CI/CD)
 - 🔐 Intérêt pour la **cybersécurité**, les **réseaux** et l'**informatique industrielle**
 - 🤝 Expérience en entreprise (stage de développeur web) et en équipe **Agile Scrum**
@@ -107,7 +108,7 @@ Chaque projet a un README avec des captures, les instructions pour le lancer et 
 <td width="50%" valign="top">
 <a href="https://github.com/amarwade/projet-blog-fin-d-etude"><img src="captures/blog.webp" alt="Blog communautaire sécurisé" width="100%"></a>
 <br><b><a href="https://github.com/amarwade/projet-blog-fin-d-etude">Blog communautaire sécurisé</a></b><br>
-<sub>Projet de fin d'études : authentification Keycloak (OAuth2) et rôles avec Spring Security.</sub><br>
+<sub>Projet de fin de DUT : authentification Keycloak (OAuth2) et rôles avec Spring Security.</sub><br>
 <sub><i>Java · Spring Boot · Vaadin · Keycloak</i></sub>
 </td>
 </tr>
@@ -159,9 +160,10 @@ Chaque projet a un README avec des captures, les instructions pour le lancer et 
 
 ## 🎓 Parcours
 
-- **2025 – 2027** : cycle ingénieur en informatique, EILCO (Calais)
+- **2025 – 2028** : cycle ingénieur en informatique, EILCO (Calais), 2e année en cours
 - **Janv. – juin 2026** : projet solidaire FACE Côte d'Opale, responsable terrain
 - **Juin – juill. 2025** : stage de développeur d'application web, InTouch Group (Spring Boot, Vaadin, Keycloak)
+- **2023 – 2025** : DUT Informatique, mention Bien, École Supérieure Polytechnique (Dakar)
 - **Certifications** : Java Masterclass (Udemy), Cybercriminalité (UNODC, 2026), Data Communication & Network Technology (Huawei, 2024), Machine Learning A-Z (en cours)
 
 ---
